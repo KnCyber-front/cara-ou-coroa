@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tv_titulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/cara_ou_coroa"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Escolha da opção -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/escolha_sua_op_o"
+        android:textSize="18sp"
+        android:layout_marginBottom="16dp"/>
+
+    <LinearLayout
+        style="?android:attr/buttonBarStyle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="32dp">
+
+        <Button
+            android:id="@+id/btn_cara"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="120dp"
+            android:layout_height="60dp"
+            android:text="@string/cara"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/btn_coroa"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="122dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginLeft="16dp"
+            android:text="@string/coroa"
+            android:textSize="18sp" />
+    </LinearLayout>
+
+    <!-- Moeda -->
+
+    <!-- Botão Iniciar -->
+    <ImageView
+        android:id="@+id/img_moeda"
+        android:layout_width="199dp"
+        android:layout_height="200dp"
+        android:layout_marginBottom="32dp"
+        android:contentDescription="@string/todo"
+        android:src="@drawable/cara" />
+
+    <Button
+        android:id="@+id/btn_iniciar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/iniciar_o_jogo"
+        android:textSize="18sp"
+        android:enabled="false"/>
+
+    <!-- Resultado -->
+    <TextView
+        android:id="@+id/tv_resultado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginTop="24dp"/>
+
+    <!-- Contadores -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="32dp">
+
+        <TextView
+            android:id="@+id/tv_vitorias"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="32dp"
+            android:text="@string/vit_rias_0"
+            android:textSize="18sp"
+            android:layout_marginEnd="32dp"/>
+
+        <TextView
+            android:id="@+id/tv_derrotas"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/derrotas_0"
+            android:textSize="18sp"/>
+    </LinearLayout>
+
+</LinearLayout>

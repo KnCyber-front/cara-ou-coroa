@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">caraoucoroa</string>
+    <string name="vit_rias_0">Vitórias: 0</string>
+    <string name="derrotas_0">Derrotas: 0</string>
+    <string name="iniciar_o_jogo">INICIAR O JOGO</string>
+    <string name="coroa">COROA</string>
+    <string name="cara">CARA</string>
+    <string name="escolha_sua_op_o">Escolha sua opção:</string>
+    <string name="cara_ou_coroa">Cara ou Coroa</string>
+    <string name="todo">TODO</string>
+</resources>
